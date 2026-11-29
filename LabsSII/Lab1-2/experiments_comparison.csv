@@ -1,0 +1,2 @@
+experiment,epochs_trained,acc,precision,recall,f1,roc_auc
+augmented,50,0.9143,0.9158,0.9158,0.9157,0.9923
